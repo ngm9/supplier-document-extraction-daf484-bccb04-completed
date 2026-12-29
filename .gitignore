@@ -1,0 +1,4 @@
+documents_extracted.xlsx
+__pycache__/
+.venv/
+.pytest_cache/
